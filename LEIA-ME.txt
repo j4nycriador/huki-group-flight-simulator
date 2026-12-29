@@ -1,0 +1,15 @@
+737 MAX 7 - instruções
+
+Modelo: 737-MAX-7.glb
+Animações: "trem_recolher" e "trem_baixar" (7 s). Tocar uma vez (LoopOnce, clampWhenFinished = true).
+O trem some ao terminar de recolher (fica dentro da fuselagem).
+
+Sons (WAV em loop, o GLB não guarda áudio):
+- motor.wav: volume 0.25 + N1*0.6; velocidade 0.8 + N1*0.7
+- rugido.wav: volume N1*N1*0.8; velocidade 0.8 + N1*0.4
+- vento.wav: volume min(0.5, velocidade_em_nós/500)
+N1 vai de 0 a 1. No navegador, iniciar o áudio após um toque do usuário.
+São amostras do repositório (motor CFM), não uma gravação do LEAP-1B.
+
+Licença GPL 2.0 (LICENSE.txt). Fonte: https://github.com/REXO-77/737-MAX
+Alteração: fuselagem encurtada, vidros adicionados, animação do trem.
