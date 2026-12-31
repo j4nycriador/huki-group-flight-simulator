@@ -1,0 +1,37 @@
+EMBRAER E170 - HUKI GROUP Flight Simulator
+
+INSTALAÇÃO
+Envie todos os arquivos do pacote para a raiz do repositório, substituindo os existentes.
+O pilot.js pilota qualquer aeronave registrada com HUKI_PILOTO.registrar; o e170.js só tem os dados do E170.
+
+DIAGNÓSTICO DO ORIGINAL
+Models/erj170.ac (AC3D, ~29,8 m x 25,6 m), texturas blank/door/wing.png, animações em
+Models/E170-Model.xml (eixos originais usados), FDM JSBSim em FDM/E170.xml (não roda no
+navegador), sons em Sounds/. Convertido para GLB (glTF 2.0).
+
+FUNCIONA (via pilot.js): flaps UP,1-5,FULL; ailerons; profundor; leme; spoilers; trem; fans.
+Sons: jet (contínuo), APU ao ligar/desligar, flaps, trem.
+
+PENDENTE
+- Cockpit e cabine originais não foram convertidos (sem câmera interna).
+- Sem rotação das rodas, portas do trem/passageiros, reversor e flexão da asa.
+- Sem som de vento (o módulo não usa); não há teste de áudio.
+- Sem LOD. Carrega só quando você escolhe o E170 e libera ao sair.
+- Física do pilot.js, com os dados do E170. Asa 72,72 m² do FDM original;
+  massa 32 t e empuxo 2 x 63 kN são estimativas, não dados certificados.
+- Pinturas: as UVs originais foram preservadas; troque a textura blank dentro do GLB.
+- Para-brisa: vidro e recorte originais do modelo, pintados de preto. Janelas de passageiros originais (cylinder.003), pretas e assentadas na fuselagem.
+
+TESTES DO PACOTE ORIGINAL (antes da integração): física de decolagem e pouso, execução do módulo com
+Cesium simulado e vistas renderizadas da geometria. NÃO testado: Cesium real, iPhone,
+texturas na tela, som, spawn e mapa.
+
+CRÉDITOS E LICENÇA (GPL 2.0, ver E170-LICENSE.txt)
+FlightGear E-jet family: Tobias Dammers (mantenedor) e colaboradores; sons: HanselVB;
+pintura base: theomegahangar. Fonte: https://github.com/tdammers/E-jet-family-YV
+Modificações (29/12/2026): conversão para GLB, texturas em JPEG, vidros, animação em
+JavaScript. O código-fonte do módulo é o e170.js.
+
+ANIMAÇÕES DENTRO DO GLB (para uso sem o e170.js):
+trem_recolher, trem_baixar (7 s), flaps_estender, flaps_recolher (9 s). Tocar uma vez (LoopOnce).
+O GLB não guarda áudio: usar os WAV. Os dois sons de APU têm volume original baixo.
