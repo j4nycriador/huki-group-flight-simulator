@@ -1,0 +1,11 @@
+BOEING 767-200 NO HUKI
+
+Modelo: Erez Werber / FSX AI Bureau (FAIB).
+Licença: CC BY-NC-SA (sem uso comercial; crédito; mesma licença nas versões modificadas).
+https://creativecommons.org/licenses/by-nc-sa/4.0/ (confirme a versão na sua autorização)
+Modificado: pintura removida; trem, flaps e animações acrescentados; convertido para o HUKI.
+
+Som: b767-motor.wav é uma amostra CF34 do FlightGear E-jet family (GPL 2.0, ver B767-LICENSE-SOM.txt). Não é de 767.
+
+Livery: botão "Livery do 767". Use b767-modelo-livery.jpg como gabarito (imagem quadrada).
+A livery fica salva só no aparelho de quem enviou.
