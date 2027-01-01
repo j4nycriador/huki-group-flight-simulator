@@ -1,0 +1,21 @@
+777-300ER + TROCADOR DE LIVERY (iPhone)
+
+INSTALAR
+1. No app Arquivos, toque no .zip para extrair.
+2. No GitHub, abra o seu repositório > Add file > Upload files.
+3. Em "choose your files", escolha Arquivos, entre na pasta extraída, toque em "..." > Selecionar > Selecionar Tudo.
+4. Toque em Commit changes. Não apague nada antes: nomes iguais são substituídos.
+5. Na aba Actions, espere o ✅.
+6. Abra o site com ?v=60 no final do endereço.
+
+PINTAR
+1. Abra 777-guia.png num app com camadas (ex.: ibis Paint).
+2. Crie uma camada acima e pinte sobre as formas brancas.
+3. Antes de salvar, oculte a camada do guia e deixe um fundo branco.
+4. Salve como imagem quadrada (2048 x 2048). O nome do arquivo vira o nome da livery.
+
+TROCAR A LIVERY
+1. No jogo, toque em "Livery do 777" (tela inicial ou menu da seta).
+2. Toque no botão de arquivo e escolha sua imagem.
+3. Inicie o voo com o 777. Se já estiver voando nele, saia e entre de novo.
+A pintura fica salva só neste aparelho. Outros jogadores veem o seu 777 branco.
